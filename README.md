@@ -61,6 +61,8 @@ endorsed by, or commissioned by UTMB Group, NYRR or any race organiser.
 
 The source is private; this repository is the project's public face, and the
 code is available for review on request.
+The method is public: the spec, the deviations log and the session rules
+the project was built against are in [`docs/`](docs/).
 
 Want a flythrough of your route — a trek, a race, a destination?
 **[codingrajan@gmail.com](mailto:codingrajan@gmail.com)** ·
